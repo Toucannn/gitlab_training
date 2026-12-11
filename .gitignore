@@ -1,0 +1,5 @@
+# you can have Git ignore entire folders like this
+/priv/static/assets/
+
+# or single files like this
+private_markdown.md
